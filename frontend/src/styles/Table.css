@@ -1,0 +1,200 @@
+:root {
+    --accent: #1e88e5;
+    --success: #2ecc71;
+    --danger: #e74c3c;
+    --card-bg: rgba(15, 30, 60, 0.65);
+    --card-border: rgba(255, 255, 255, 0.08);
+  }
+  
+  /* ---------- Table Card ---------- */
+  .table-card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    padding: 18px;
+    border: 1px solid var(--card-border);
+    backdrop-filter: blur(8px);
+    color: #fff;
+  }
+  
+  /* ---------- Filter Bar ---------- */
+  .table-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  
+  .filter-input,
+  .filter-select {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    outline: none;
+    transition: all 0.2s ease;
+  }
+  
+  .filter-input:focus,
+  .filter-select:focus {
+    border-color: var(--accent);
+    background: rgba(255, 255, 255, 0.1);
+  }
+  
+  /* ---------- Buttons ---------- */
+  .btn-primary,
+  .btn-secondary,
+  .btn-danger {
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .btn-primary {
+    background: var(--accent);
+    color: #fff;
+  }
+  .btn-primary:hover {
+    background: #1565c0;
+  }
+  
+  .btn-secondary {
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+  }
+  .btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.15);
+  }
+  
+  .btn-danger {
+    background: var(--danger);
+    color: #fff;
+  }
+  .btn-danger:hover {
+    background: #c0392b;
+  }
+  
+  .btn-primary:disabled,
+  .btn-secondary:disabled,
+  .btn-danger:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  
+  /* ---------- Table Styling ---------- */
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .data-table th,
+  .data-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: left;
+  }
+  
+  .data-table thead {
+    background: rgba(255, 255, 255, 0.06);
+  }
+  
+  .data-table th {
+    font-weight: 600;
+    font-size: 14px;
+  }
+  
+  .data-table tr:hover {
+    background: rgba(255, 255, 255, 0.04);
+  }
+  
+  .checkbox-modern {
+    accent-color: var(--accent);
+    transform: scale(1.1);
+    cursor: pointer;
+  }
+  
+  /* ---------- Badge Status ---------- */
+  .badge {
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+    cursor: pointer;
+    user-select: none;
+  }
+  
+  .badge.success {
+    background: rgba(46, 204, 113, 0.15);
+    color: var(--success);
+  }
+  
+  .badge.danger {
+    background: rgba(231, 76, 60, 0.15);
+    color: var(--danger);
+  }
+  
+  .badge:hover {
+    transform: scale(1.05);
+  }
+  
+  /* ---------- Modal ---------- */
+  .modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+  }
+  
+  .modal-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 20px;
+    width: 100%;
+    max-width: 400px;
+    color: #fff;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  }
+  
+  .modal-card h3 {
+    margin-top: 0;
+  }
+  
+  .modal-card textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    resize: vertical;
+    margin-top: 10px;
+    min-height: 100px;
+  }
+  
+  .modal-card textarea:focus {
+    border-color: var(--accent);
+  }
+  
+  .modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  
+  /* ---------- Responsive ---------- */
+  @media (max-width: 768px) {
+    .table-actions {
+      flex-direction: column;
+    }
+  }
+  

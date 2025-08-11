@@ -1,0 +1,46 @@
+.topbar {
+    height: 80px; /* lebih tinggi biar logo muat */
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Logo tetap di tengah */
+    background: var(--primary-blue);
+    backdrop-filter: blur(8px);
+    padding: 0 18px;
+    color: #fff;
+    position: relative;
+  }
+  
+  .topbar-logo {
+    height: 56px; /* ukuran logo diperbesar */
+  }
+  
+  .topbar-left,
+  .topbar-right {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  
+  .topbar-left {
+    left: 18px;
+  }
+  
+  .topbar-right {
+    right: 18px;
+  }
+  
+  .btn-toggle {
+    border: none;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    padding: 8px 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .btn-toggle:hover {
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: var(--hover-glow);
+  }
+  

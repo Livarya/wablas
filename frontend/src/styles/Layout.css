@@ -1,0 +1,68 @@
+:root {
+  --sidebar-w: 260px;
+  --sidebar-w-collapsed: 70px;
+  --primary-blue: rgba(10, 25, 47, 0.85);
+  --card-blue: rgba(15, 30, 60, 0.65);
+  --accent: #1e88e5;
+  --topbar-h: 80px;
+}
+
+/* Background */
+.app-background {
+  min-height: 100vh;
+  display: flex;
+  background: url("../assets/gedung-sate.jpg") center/cover no-repeat fixed;
+  position: relative;
+  color: #fff;
+  flex-direction: column;
+}
+
+.app-background::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 25, 47, 0.85);
+  backdrop-filter: blur(8px) saturate(110%);
+  z-index: 0;
+}
+
+/* Overlay untuk mobile */
+.sidebar-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  transition: opacity 320ms;
+  z-index: 1098;
+  pointer-events: none;
+}
+
+.sidebar-overlay.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Main layout */
+.layout-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding-top: var(--topbar-h);
+  transition: margin-left 0.3s ease;
+  z-index: 1;
+}
+
+.layout-content {
+  flex: 1;
+  padding: 28px;
+  display: flex;
+  justify-content: center;
+}
+
+.content-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 12px;
+  padding: 18px;
+}

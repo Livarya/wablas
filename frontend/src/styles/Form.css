@@ -1,0 +1,144 @@
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 64px);
+    padding: 20px;
+  }
+  
+  .form-card {
+    background: rgba(15, 30, 60, 0.65);
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(8px);
+    color: #fff;
+    width: 100%;
+    max-width: 580px;
+  }
+  
+  .form-title {
+    text-align: center;
+    margin-bottom: 22px;
+    font-size: 24px;
+    font-weight: 700;
+  }
+  
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .form-grid label {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+  }
+  
+  .form-grid input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    margin-top: 6px;
+    background: rgba(255, 255, 255, 0.06);
+    color: #fff;
+    font-size: 15px;
+    transition: border 0.3s, box-shadow 0.3s;
+  }
+  
+  .form-grid input:focus {
+    border-color: #1e88e5;
+    box-shadow: 0 0 8px rgba(30, 136, 229, 0.6);
+    outline: none;
+  }
+  
+  .form-grid input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+  }
+  
+  /* Toggle Switch Modern */
+  .toggle-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 10px;
+  }
+  
+  .switch {
+    position: relative;
+    display: inline-block;
+    width: 46px;
+    height: 24px;
+  }
+  
+  .switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+  
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    background-color: #ccc;
+    border-radius: 34px;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition: 0.4s;
+  }
+  
+  .slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    border-radius: 50%;
+    transition: 0.4s;
+  }
+  
+  .switch input:checked + .slider {
+    background-color: #1e88e5;
+  }
+  
+  .switch input:checked + .slider:before {
+    transform: translateX(22px);
+  }
+  
+  /* Button */
+  .form-actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+  }
+  
+  .btn-primary {
+    background: #1e88e5;
+    color: #fff;
+    padding: 12px 26px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    border: none;
+    transition: background 0.3s, transform 0.2s;
+  }
+  
+  .btn-primary:hover {
+    background: #1565c0;
+    transform: scale(1.03);
+  }
+  
+  /* Responsive */
+  @media (max-width: 600px) {
+    .form-card {
+      padding: 20px;
+    }
+  }
+  
